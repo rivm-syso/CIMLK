@@ -23,8 +23,8 @@
                     ]
                 }
             ],
-            subtitle: "Versie 1.4",
-            publishDate: "2026-04-29",
+            subtitle: "Versie 1.5",
+            publishDate: "2026-12-03",
             specStatus: "unofficial", // Remove specStatus when releasing IML
             shortName: "IMLK",
             inLanguage: "nl",
@@ -83,7 +83,7 @@
             overflow: auto !important;
         }
     </style>
-    <script src='respec-w3c-35.6.1.js' class='remove'></script>
+    <script src='respec-w3c-37.7.3.js' class='remove'></script>
 </head>
 <body>
 <h1 id="title">Informatiemodel Monitoring Luchtkwaliteit</h1>
@@ -1035,59 +1035,64 @@
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
 </table>
 </section>
-<section id="RekenresultaatVeehouderij.pm10Overschrijdingsdagen">
-<h4>pm10Overschrijdingsdagen</h4>
+<section id="RekenresultaatVeehouderij.pm10Overschrijdingsdagen50">
+<h4>pm10Overschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen op de receptor.</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 50 microgram per kubieke meter op de receptor.</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10Overschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
-<section id="RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen">
-<h4>pm10BronbijdrageOverschrijdingsdagen</h4>
+<section id="RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen50">
+<h4>pm10BronbijdrageOverschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>De berekende bronbijdrage voor PM10 overschrijdingsdagen op de receptor.</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>De berekende bronbijdrage voor PM10 overschrijdingsdagen &gt; 50 microgram per kubieke meter op de receptor.</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10BronbijdrageOverschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
-<section id="RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen">
-<h4>pm10AchtergrondOverschrijdingsdagen</h4>
+<section id="RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen50">
+<h4>pm10AchtergrondOverschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>PM10 overschrijdingsdagen op basis van de achtergrond waarmee gerekend is (inclusief correctie voor dubbeltelling).</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>PM10 overschrijdingsdagen &gt; 50 microgram per kubieke meter op basis van de achtergrond waarmee gerekend is (inclusief correctie voor dubbeltelling).</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10AchtergrondOverschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
-<section id="RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen">
-<h4>pm10GCNOverschrijdingsdagen</h4>
+<section id="RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen50">
+<h4>pm10GCNOverschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het aantal overschrijdingsdagen op basis van de GCN.</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het aantal overschrijdingsdagen &gt; 50 microgram per kubieke meter op basis van de GCN.</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10GCNOverschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
-<section id="RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen">
-<h4>pm10DubtelcorrectieOverschrijdingsdagen</h4>
+<section id="RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen50">
+<h4>pm10DubtelcorrectieOverschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Toegepaste dubbeltellingscorrectie voor de bijdrage van veehouderijen op het aantal PM10 overschrijdingsdagen.</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Toegepaste dubbeltellingscorrectie voor de bijdrage van veehouderijen op het aantal PM10 overschrijdingsdagen &gt; 50 microgram per kubieke meter.</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10DubtelcorrectieOverschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
 <section id="RekenresultaatVeehouderij.isCluster">
@@ -1098,6 +1103,66 @@
 <tr border="0"><td width=200><b>Type</b></td><td>boolean</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>ja</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+</table>
+</section>
+<section id="RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen45">
+<h4>pm10AchtergrondOverschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>PM10 overschrijdingsdagen &gt; 45 microgram per kubieke meter op basis van de achtergrond waarmee gerekend is (inclusief correctie voor dubbeltelling).</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10AchtergrondOverschrijdingsdagen45 != NULL)</td></tr>
+</table>
+</section>
+<section id="RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen45">
+<h4>pm10BronbijdrageOverschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>De berekende bronbijdrage voor PM10 overschrijdingsdagen &gt; 45 microgram per kubieke meter op de receptor.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10BronbijdrageOverschrijdingsdagen45 != NULL)</td></tr>
+</table>
+</section>
+<section id="RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen45">
+<h4>pm10DubtelcorrectieOverschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Toegepaste dubbeltellingscorrectie voor de bijdrage van veehouderijen op het aantal PM10 overschrijdingsdagen &gt; 45 microgram per kubieke meter.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10DubtelcorrectieOverschrijdingsdagen45 != NULL)</td></tr>
+</table>
+</section>
+<section id="RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen45">
+<h4>pm10GCNOverschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het aantal overschrijdingsdagen &gt; 45 microgram per kubieke meter op basis van de GCN.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10GCNOverschrijdingsdagen45 != NULL)</td></tr>
+</table>
+</section>
+<section id="RekenresultaatVeehouderij.pm10Overschrijdingsdagen45">
+<h4>pm10Overschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 45 microgram per kubieke meter op de receptor.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10Overschrijdingsdagen45 != NULL)</td></tr>
 </table>
 </section>
 <section>
@@ -1308,15 +1373,16 @@
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
 </table>
 </section>
-<section id="RekenresultaatWegverkeer.pm10Overschrijdingsdagen">
-<h4>pm10Overschrijdingsdagen</h4>
+<section id="RekenresultaatWegverkeer.pm10Overschrijdingsdagen50">
+<h4>pm10Overschrijdingsdagen50</h4>
 <table width=100%>
 <tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
-<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen op de receptor.</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 50 microgram PM10 per kubieke meter op de receptor.</td></tr>
 <tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
 <tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde < 2027 || monitoringsjaar < 2030) DAN (pm10Overschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
 <section id="RekenresultaatWegverkeer.pm10SRM1">
@@ -1520,6 +1586,18 @@
 <tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde IN [2021, 2022]) DAN (ecGCN == NULL) ANDERS (ecGCN != NULL)</td></tr>
 </table>
 </section>
+<section id="RekenresultaatWegverkeer.pm10Overschrijdingsdagen45">
+<h4>pm10Overschrijdingsdagen45</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 45 microgram PM10 per kubieke meter op de receptor.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm10Overschrijdingsdagen45 != NULL)</td></tr>
+</table>
+</section>
 <section id="RekenresultaatWegverkeer.ecHWNdubtelcorrectie">
 <h4>ecHWNdubtelcorrectie</h4>
 <table width=100%>
@@ -1531,6 +1609,18 @@
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
 </table>
 </section>
+<section id="RekenresultaatWegverkeer.pm25Overschrijdingsdagen25">
+<h4>pm25Overschrijdingsdagen25</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 25 microgram PM2,5 per kubieke meter op de receptor.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (pm25Overschrijdingsdagen25 != NULL)</td></tr>
+</table>
+</section>
 <section id="RekenresultaatWegverkeer.ecGCNenEigenCorrectie">
 <h4>ecGCNenEigenCorrectie</h4>
 <table width=100%>
@@ -1540,6 +1630,18 @@
 <tr border="0"><td width=200><b>Eenheid</b></td><td>microgram / kubieke meter</td></tr>
 <tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
 <tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+</table>
+</section>
+<section id="RekenresultaatWegverkeer.no2Overschrijdingsdagen50">
+<h4>no2Overschrijdingsdagen50</h4>
+<table width=100%>
+<tr border="0"><td width=200><b>Stereotype</b></td><td>Attribuutsoort</td></tr>
+<tr border="0"><td width=200 valign=top><b>Definitie</b></td><td>Het berekende aantal overschrijdingsdagen &gt; 50 microgram NO2 per kubieke meter op de receptor.</td></tr>
+<tr border="0"><td width=200><b>Type</b></td><td>Real</td></tr>
+<tr border="0"><td width=200><b>Eenheid</b></td><td>dag / jaar</td></tr>
+<tr border="0"><td width=200><b>Identificerend</b></td><td>nee</td></tr>
+<tr border="0"><td width=200><b>Kardinaliteit</b></td><td>1</td></tr>
+<tr border="0"><td width=200 valign=top><b>Constraints</b></td><td>ALS (monitoringsronde >= 2027) DAN (no2Overschrijdingsdagen50 != NULL)</td></tr>
 </table>
 </section>
 <section>
@@ -3052,6 +3154,13 @@
                     </tr>
                     <tr>
                         <td></td>
+                        <td>no2Overschrijdingsdagen50</td>
+                        <td>no2Ovd50</td>
+                        <td><a href="#RekenresultaatWegverkeer.no2Overschrijdingsdagen50">RekenresultaatWegverkeer.no2Overschrijdingsdagen50</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
                         <td>noxSRM1</td>
                         <td>noxSRM1</td>
                         <td><a href="#RekenresultaatWegverkeer.noxSRM1">RekenresultaatWegverkeer.noxSRM1</a></td>
@@ -3148,7 +3257,14 @@
                         <td></td>
                         <td>pm10Overschrijdingsdagen</td>
                         <td>pm10Ovd</td>
-                        <td><a href="#RekenresultaatWegverkeer.pm10Overschrijdingsdagen">RekenresultaatWegverkeer.pm10Overschrijdingsdagen</a>
+                        <td><a href="#RekenresultaatWegverkeer.pm10Overschrijdingsdagen50">RekenresultaatWegverkeer.pm10Overschrijdingsdagen50</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10Overschrijdingsdagen45</td>
+                        <td>pm10Ovd45</td>
+                        <td><a href="#RekenresultaatWegverkeer.pm10Overschrijdingsdagen45">RekenresultaatWegverkeer.pm10Overschrijdingsdagen45</a>
                         </td>
                     </tr>
                     <tr>
@@ -3195,6 +3311,13 @@
                         <td>pm25Concentratie</td>
                         <td>pm25Conc</td>
                         <td><a href="#RekenresultaatWegverkeer.pm25Concentratie">RekenresultaatWegverkeer.pm25Concentratie</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm25Overschrijdingsdagen25</td>
+                        <td>pm25Ovd25</td>
+                        <td><a href="#RekenresultaatWegverkeer.pm25Overschrijdingsdagen25">RekenresultaatWegverkeer.pm25Overschrijdingsdagen25</a>
                         </td>
                     </tr>
                     <tr>
@@ -3696,35 +3819,70 @@
                         <td></td>
                         <td>pm10Overschrijdingsdagen</td>
                         <td>
-                            <a href="#RekenresultaatVeehouderij.pm10Overschrijdingsdagen">RekenresultaatVeehouderij.pm10Overschrijdingsdagen</a>
+                            <a href="#RekenresultaatVeehouderij.pm10Overschrijdingsdagen50">RekenresultaatVeehouderij.pm10Overschrijdingsdagen50</a>
                         </td>
                     </tr>
                     <tr>
                         <td></td>
                         <td>pm10BronbijdrageOverschrijdingsdagen</td>
                         <td>
-                            <a href="#RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen">RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen</a>
+                            <a href="#RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen50">RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen50</a>
                         </td>
                     </tr>
                     <tr>
                         <td></td>
                         <td>pm10AchtergrondOverschrijdingsdagen</td>
                         <td>
-                            <a href="#RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen">RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen</a>
+                            <a href="#RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen50">RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen50</a>
                         </td>
                     </tr>
                     <tr>
                         <td></td>
                         <td>pm10GCNOverschrijdingsdagen</td>
                         <td>
-                            <a href="#RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen">RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen</a>
+                            <a href="#RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen50">RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen50</a>
                         </td>
                     </tr>
                     <tr>
                         <td></td>
                         <td>pm10DubtelcorrectieOverschrijdingsdagen</td>
                         <td>
-                            <a href="#RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen">RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen</a>
+                            <a href="#RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen50">RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen50</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10Overschrijdingsdagen45</td>
+                        <td>
+                            <a href="#RekenresultaatVeehouderij.pm10Overschrijdingsdagen45">RekenresultaatVeehouderij.pm10Overschrijdingsdagen45</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10BronbijdrageOverschrijdingsdagen45</td>
+                        <td>
+                            <a href="#RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen45</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10AchtergrondOverschrijdingsdagen45</td>
+                        <td>
+                            <a href="#RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen45</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10GCNOverschrijdingsdagen45</td>
+                        <td>
+                            <a href="#RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen45</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>pm10DubtelcorrectieOverschrijdingsdagen45</td>
+                        <td>
+                            <a href="#RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen45</a>
                         </td>
                     </tr>
                     <tr>
@@ -3758,14 +3916,54 @@
     <p>Dit is de lijst van wijzigingen die per nieuwe versie van het Informatiemodel Monitoring Luchtkwaliteit
         gepubliceerd zijn.</p>
     <section>
-		<h3>Versie 1.4 (huidige versie)</h3>
-		<ul>
-			<li>Correctiegebieden verwijderd.</li>
-			<li>Tekst gewijzigd m.b.t. vervanging NSL-monitoringtool.</li>
-			<li>Referentie naar SLA-maatregelen weggehaald uit Maatregel beschrijving.</li>
-		</ul>
-	</section>
-	<section>
+        <h3>Versie 1.5 (huidige versie)</h3>
+        <ul>
+            <li>Vanaf monitoringsronde 2027 worden er, naast de PM10 overschrijdingsdagen > 50 µg/m³, ook de volgende waarden berekend om te voldoen aan de nieuwe richtlijn:
+                <ul>
+                    <li>PM10 overschrijdingsdagen > 45 µg/m³ (wegverkeer en veehouderijen)</li>
+                    <li>PM2,5 overschrijdingsdagen > 25 µg/m³ (wegverkeer)</li>
+                    <li>NO2 overschrijdingsdagen > 50 µg/m³ (wegverkeer)</li>
+                </ul>
+            </li>
+            <li>De nieuwe attributen zijn toegevoegd:
+                <ul>
+                    <li><a href="#RekenresultaatWegverkeer.pm10Overschrijdingsdagen45">RekenresultaatWegverkeer.pm10Overschrijdingsdagen45</a></li>
+                    <li><a href="#RekenresultaatWegverkeer.pm25Overschrijdingsdagen25">RekenresultaatWegverkeer.pm25Overschrijdingsdagen25</a></li>
+                    <li><a href="#RekenresultaatWegverkeer.no2Overschrijdingsdagen50">RekenresultaatWegverkeer.no2Overschrijdingsdagen50</a></li>
+                    <li><a href="#RekenresultaatVeehouderij.pm10Overschrijdingsdagen45">RekenresultaatVeehouderij.pm10Overschrijdingsdagen45</a></li>
+                    <li><a href="#RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen45</a></li>
+                    <li><a href="#RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen45</a></li>
+                    <li><a href="#RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen45</a></li>
+                    <li><a href="#RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen45">RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen45</a></li>
+                </ul>
+            </li>
+            <li>De bestaande PM10-overschrijdingsdagen-attributen zijn in het informatiemodel hernoemd zodat het duidelijk is dat het over de oude `> 50 µg/m³`-variant gaat:
+                <ul>
+                    <li>RekenresultaatWegverkeer.pm10Overschrijdingsdagen hernoemd naar <a href="#RekenresultaatWegverkeer.pm10Overschrijdingsdagen50">pm10Overschrijdingsdagen50</a></li>
+                    <li>RekenresultaatVeehouderij.pm10Overschrijdingsdagen hernoemd naar <a href="#RekenresultaatVeehouderij.pm10Overschrijdingsdagen50">pm10Overschrijdingsdagen50</a></li>
+                    <li>RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen hernoemd naar <a href="#RekenresultaatVeehouderij.pm10BronbijdrageOverschrijdingsdagen50">pm10BronbijdrageOverschrijdingsdagen50</a></li>
+                    <li>RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen hernoemd naar <a href="#RekenresultaatVeehouderij.pm10AchtergrondOverschrijdingsdagen50">pm10AchtergrondOverschrijdingsdagen50</a></li>
+                    <li>RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen hernoemd naar <a href="#RekenresultaatVeehouderij.pm10GCNOverschrijdingsdagen50">pm10GCNOverschrijdingsdagen50</a></li>
+                    <li>RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen hernoemd naar <a href="#RekenresultaatVeehouderij.pm10DubtelcorrectieOverschrijdingsdagen50">pm10DubtelcorrectieOverschrijdingsdagen50</a></li>
+                </ul>
+            </li>
+            <li>De nieuwe attributen zijn toegevoegd aan uitwisselbestanden voor <a href="#rekenresultaten">wegverkeer</a> en <a href="#rekenresultaten-0">veehouderijen</a>
+                <ul>
+                    <li>Er is gekozen om de bestaande attributen in de uitwisselbestanden <b>niet</b> te veranderen, t.b.v. achterwaartse compatibiliteit.</li>
+                </ul>
+            </li>
+            <li>De nieuwe attributen zijn toegevoegd aan diagrammen voor <a href="#wegverkeer">wegverkeer</a> en <a href="#veehouderijen">veehouderijen</a></li>
+        </ul>
+    </section>
+    <section>
+        <h3><a href="https://rivm-syso.github.io/CIMLK/1.4/index.html">Versie 1.4</a></h3>
+        <ul>
+            <li>Correctiegebieden verwijderd.</li>
+            <li>Tekst gewijzigd m.b.t. vervanging NSL-monitoringtool.</li>
+            <li>Referentie naar SLA-maatregelen weggehaald uit Maatregel beschrijving.</li>
+        </ul>
+    </section>
+    <section>
         <h3><a href="https://rivm-syso.github.io/CIMLK/1.3/index.html">Versie 1.3</a></h3>
         <ul>
             <li>Tekst bij <a href="#nen3610">NEN3610 en identificatie</a> versimpeld.</li>
